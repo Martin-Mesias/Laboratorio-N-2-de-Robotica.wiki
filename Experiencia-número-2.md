@@ -15,6 +15,14 @@ Una vez hecha las conexiones se procede a crear el código en la interfaz de Ard
 
 El código de este diagrama y sus comentarios están en el siguiente link: [Codigo 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Codigo_1_enciende_y_apaga_led_.ino)
 
-2) Variar la intensidad de un led (ciclo for)
+2) Variar la intensidad de un led (ciclo for).
 
+El segundo circuito que se armó consistió de : 
+* Un led
+* Una resistencia
+* Cables
 
+Solo se ha de modificar el código anterior, puesto que se han de usar los mismos materiales, para hacer que el led varié su intensidad de forma automática se ha de usar el ciclo for, para el primer ciclo se le entrega un valor inicial de cero, el
+cual se ha de incrementar hasta el valor máximo(255), que es donde el led alcanza el tope de brillo, a partir de ese punto se debe salir del primer ciclo e ingresar al segundo que inicia de un valor máximo(255) y se decremento hasta 0 volviendo así al primer ciclo y así sucesivamente.
+
+El código de este diagrama y sus comentarios están en el siguiente link:[Código 2](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/ciclo%20for%20in.png)
