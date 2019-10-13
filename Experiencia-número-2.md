@@ -11,6 +11,6 @@ Se propuso el siguiente diagrama eléctrico:
 
 Una vez hecha las conexiones se procede a crear el código en la interfaz de Arduino, para ello se ha de dirigir a archivos, luego a ejemplos, basics y finalmente a Blink, se abrirá unas lineas de código predeterminadas que permiten encender el led, pero se ha de definir que pin se usó como salida, ademas se modificarán los tiempos de delay para poder apreciar de mejor manera el encendido y apagado del led.
 
-El codigo de este diagrama es el siguiente : [Codigo 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Codigo_1_enciende_y_apaga_led_.ino)
+El código de este diagrama y sus comentarios están en el siguiente link: [Codigo 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Codigo_1_enciende_y_apaga_led_.ino)
 
 
