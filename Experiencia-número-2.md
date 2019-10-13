@@ -7,4 +7,5 @@ El primer circuito que se armó consistió de :
 3. Cables
 
 Se propuso el siguiente diagrama eléctrico:
+[Diagrama 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/prende%20y%20apaga%20led.png)
 
