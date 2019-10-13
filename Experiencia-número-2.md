@@ -1,7 +1,7 @@
 
 En el laboratorio se trabajó con un placa Arduino UNO, las especificaciones técnicas están en el siguiente link :(https://arduino.cl/arduino-uno/))
 
-1. Encender y apagar un led.
+1) Encender y apagar un led.
 
 El primer circuito que se armó consistió de : 
 * Un led
@@ -15,6 +15,6 @@ Una vez hecha las conexiones se procede a crear el código en la interfaz de Ard
 
 El código de este diagrama y sus comentarios están en el siguiente link: [Codigo 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Codigo_1_enciende_y_apaga_led_.ino)
 
-2. Variar la intensidad de un led (ciclo for)
+2) Variar la intensidad de un led (ciclo for)
 
 
