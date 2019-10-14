@@ -48,6 +48,15 @@ El código de este diagrama y sus comentarios están en el siguiente link:[Códi
 Durante la experiencia surgieron preguntas acerca de los componentes utilizados, las cuales fueron:
 
 1.¿Que es un led, como funciona y potencia de funcionamiento?
+Un led es un diodo, por lo que solamente permite el paso de la corriente eléctrica en un único sentido. En el sentido en que su conexión permite pasar la corriente se comporta como un interruptor cerrado y en el sentido contrario de conexión, como un interruptor abierto.Consta de dos terminales (ánodo y cátodo), la conexión mas larga corresponde al positivo y la mas corta al negativo. Para que pase la corriente y emita luz se debe conectar la patilla larga al polo positivo y la corta al negativo. En caso contrario la corriente no pasará y no emitirá luz.
 
+Los led trabajan a tensiones más o menos de 2V (dos voltios). Si queremos conectarlos a otra tensión diferente deberemos conectar una resistencia en serie con él para que parte de la tensión se quede en la resistencia y al led solo le queden los 2V.
 
 2.¿Que es la velocidad reloj?
+
+Al momento de seleccionar un modelo de Arduino, existen varios elementos a considerar, ya sea el numero de pines, micro controlador, parámetros de voltaje y corriente etc., velocidad reloj,
+esta última en dispositivos basados en microcontroladores/microprocesadores es necesaria su cuantifiacion, para ello necesitan un oscilador que les permita llevar a cabo las tareas en tiempo de ejecución. Este oscilador es el responsable del conteo del tiempo. Entre más alta sea la frecuencia de oscilación, contaremos con un procesamiento más rápido de la información.(Los Arduinos normalmente trabajan en 16 MHz, aunque esto no es una regla).
+
+3.¿Que es un oscilador de cristal?
+
+Un oscilador de cristal es un oscilador electrónico que utiliza la resonancia mecánica de un cristal vibratorio de material piezoeléctrico para crear una señal eléctrica con una frecuencia precisa.​ Esta frecuencia se utiliza comúnmente para controlar el tiempo, como en los relojes de cuarzo, para proporcionar una señal de reloj estable para circuitos integrados digitales y para estabilizar las frecuencias de los transmisores y receptores de radio. El tipo más común de resonador piezoeléctrico utilizado es el cristal de cuarzo, por lo que los circuitos osciladores que los incorporan se conocieron como osciladores de cristal.
