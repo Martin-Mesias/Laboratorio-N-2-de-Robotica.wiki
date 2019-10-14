@@ -45,3 +45,9 @@ Para este objetivo se ha de usar un potenciómetro que permite en términos simp
 
 El código de este diagrama y sus comentarios están en el siguiente link:[Código 3](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Brillo_Led_potenciometro.ino)
 
+Durante la experiencia surgieron preguntas acerca de los componentes utilizados, las cuales fueron:
+
+1.¿Que es un led, como funciona y potencia de funcionamiento?
+
+
+2.¿Que es la velocidad reloj?
