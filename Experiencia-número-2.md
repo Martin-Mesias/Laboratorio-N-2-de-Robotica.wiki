@@ -38,4 +38,10 @@ El segundo circuito que se armó consistió de :
 * Cables
 * Un potenciómetro
 
-Para este objetivo se ha de usar un potenciómetro que permite en términos simples dividir el voltaje manualmente
+Se propuso el siguiente diagrama eléctrico:
+[Diagrama 3](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Potenciometro.png)
+
+Para este objetivo se ha de usar un potenciómetro que permite en términos simples dividir el voltaje manualmente, al momento de armar el código se ha de tener en cuenta que para leer el valor del potenciómetro se usará analogRead, cuyo rango de lectura es de 0 a 1023 y para usar este valor en analogWrite se ha de dividir el valor en 4, ya que analogWrite solo permite valores entre 0 y 255.
+
+El código de este diagrama y sus comentarios están en el siguiente link:[Código 3](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Brillo_Led_potenciometro.ino)
+
