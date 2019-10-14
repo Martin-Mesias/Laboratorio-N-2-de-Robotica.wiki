@@ -48,14 +48,19 @@ El código de este diagrama y sus comentarios están en el siguiente link:[Códi
 Durante la experiencia surgieron preguntas acerca de los componentes utilizados, las cuales fueron:
 
 1.¿Que es un led, como funciona y potencia de funcionamiento?
-Un led es un diodo, por lo que solamente permite el paso de la corriente eléctrica en un único sentido. En el sentido en que su conexión permite pasar la corriente se comporta como un interruptor cerrado y en el sentido contrario de conexión, como un interruptor abierto.Consta de dos terminales (ánodo y cátodo), la conexión mas larga corresponde al positivo y la mas corta al negativo. Para que pase la corriente y emita luz se debe conectar la patilla larga al polo positivo y la corta al negativo. En caso contrario la corriente no pasará y no emitirá luz.
+
+Un led es un diodo, por lo que solamente permite el paso de la corriente eléctrica en un único sentido, en el sentido en que su conexión permite pasar la corriente se comporta como un interruptor cerrado y en el sentido contrario de conexión, como un interruptor abierto. Consta de dos terminales (ánodo y cátodo), la conexión mas larga corresponde al positivo y la mas corta al negativo. Para que pase la corriente y emita luz se debe conectar la patilla larga al polo positivo y la corta al negativo. En caso contrario la corriente no pasará y no emitirá luz.
+
+Funcionamiento del Diodo Emisor de Luz (LED)
+Cuando la electricidad pasa a través de un diodo, los átomos de uno de los materiales (contenido en un chip-reflector) son excitados a un mayor nivel. Los átomos en el primer material retienen mucha energía y requieren liberarla. Esta energía libera electrones al segundo material dentro del chip-reflector y, durante esta liberación, se produce la luz.
+
+En otras palabras, la electroluminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
 
 Los led trabajan a tensiones más o menos de 2V (dos voltios). Si queremos conectarlos a otra tensión diferente deberemos conectar una resistencia en serie con él para que parte de la tensión se quede en la resistencia y al led solo le queden los 2V.
 
 2.¿Que es la velocidad reloj?
 
-Al momento de seleccionar un modelo de Arduino, existen varios elementos a considerar, ya sea el numero de pines, micro controlador, parámetros de voltaje y corriente etc., velocidad reloj,
-esta última en dispositivos basados en microcontroladores/microprocesadores es necesaria su cuantifiacion, para ello necesitan un oscilador que les permita llevar a cabo las tareas en tiempo de ejecución. Este oscilador es el responsable del conteo del tiempo. Entre más alta sea la frecuencia de oscilación, contaremos con un procesamiento más rápido de la información.(Los Arduinos normalmente trabajan en 16 MHz, aunque esto no es una regla).
+Al momento de seleccionar un modelo de Arduino, existen varios elementos a considerar, ya sea el numero de pines, micro controlador, parámetros de voltaje y corriente , velocidad reloj, esta última en dispositivos basados en microcontroladores/microprocesadores debe ser cuantificada, para ello necesitan un oscilador que les permita llevar a cabo las tareas en tiempo de ejecución. Este oscilador es el responsable del conteo del tiempo. Entre más alta sea la frecuencia de oscilación, contaremos con un procesamiento más rápido de la información.(Los Arduinos normalmente trabajan en 16 MHz, aunque esto no es una regla).
 
 3.¿Que es un oscilador de cristal?
 
