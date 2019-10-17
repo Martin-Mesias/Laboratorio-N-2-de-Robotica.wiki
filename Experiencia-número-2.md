@@ -11,7 +11,7 @@ El primer circuito que se armó consistió de :
 Se propuso el siguiente diagrama eléctrico:
 [Diagrama 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/prende%20y%20apaga%20led.png)
 
-Una vez hecha las conexiones se procede a crear el código en la interfaz de Arduino, para ello se ha de dirigir a archivos, luego a ejemplos, basics y finalmente a Blink, se abrirá unas lineas de código predeterminadas que permiten encender el led, pero se ha de definir que pin se usó como salida, ademas se modificarán los tiempos de delay para poder apreciar de mejor manera el encendido y apagado del led.
+Una vez hecha las conexiones se procede a crear el código en la interfaz de Arduino, para ello se ha de dirigir a archivos, luego a ejemplos, basics y finalmente a Blink, se abrirá unas lineas de código predeterminadas que permiten encender el led, se define que pin se usó como salida, ademas se modificarán los tiempos de delay para poder apreciar de mejor manera el encendido y apagado del led.
 
 El código de este diagrama y sus comentarios están en el siguiente link: [Código 1](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Codigo_1_enciende_y_apaga_led_.ino)
 
@@ -25,12 +25,11 @@ El segundo circuito que se armó consistió de :
 Se propuso el siguiente diagrama eléctrico:
 [Diagrama 2](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/ciclo%20for%20in.png)
 
-Solo se ha de modificar el código anterior, puesto que se han de usar los mismos materiales, para hacer que el led varié su intensidad de forma automática se ha de usar el ciclo for, para el primer ciclo se le entrega un valor inicial de cero, el
-cual se ha de incrementar hasta el valor máximo(255), que es donde el led alcanza el tope de brillo, a partir de ese punto se debe salir del primer ciclo e ingresar al segundo que inicia de un valor máximo(255) y se decremento hasta 0 volviendo así al primer ciclo y así sucesivamente.
+Solo se ha de modificar el código anterior, puesto que se usaron los mismos materiales, para hacer que el led varié su intensidad de forma automática se usó el ciclo for, para el primer ciclo se le entrega un valor inicial de valor igual a cero, el cual se incrementó hasta el valor máximo(255), que es donde el led alcanza el tope de brillo, a partir de ese punto se debe salir del primer ciclo e ingresar al segundo que inicia de un valor máximo(255) y se decrementa hasta 0, volviendo así, al primer ciclo, esto se repite sucesivamente.
 
 El código de este diagrama y sus comentarios están en el siguiente link: [Código 2](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Brillo_Led_Ciclo_for.ino)
 
-3) Variar la intensidad de un led (Potenciometro).
+3) Variar la intensidad de un led (Potenciómetro).
 
 El segundo circuito que se armó consistió de : 
 * Un led
@@ -41,7 +40,7 @@ El segundo circuito que se armó consistió de :
 Se propuso el siguiente diagrama eléctrico:
 [Diagrama 3](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Potenciometro.png)
 
-Para este objetivo se ha de usar un potenciómetro que permite en términos simples dividir el voltaje manualmente, al momento de armar el código se ha de tener en cuenta que para leer el valor del potenciómetro se usará analogRead, cuyo rango de lectura es de 0 a 1023 y para usar este valor en analogWrite se ha de dividir el valor en 4, ya que analogWrite solo permite valores entre 0 y 255.
+Para este objetivo se ha de usar un potenciómetro, que permite, en términos simples, dividir el voltaje de forma manual. Al momento de armar el código se ha de tener en cuenta que para leer el valor del potenciómetro se usará analogRead, cuyo rango de lectura es de 0 a 1023 y para usar este valor en analogWrite se ha de dividir el valor en 4, ya que analogWrite solo permite valores entre 0 y 255.
 
 El código de este diagrama y sus comentarios están en el siguiente link:[Código 3](https://github.com/Martin-Mesias/Laboratorio-N-2-de-Robotica/blob/master/Brillo_Led_potenciometro.ino)
 
@@ -54,7 +53,7 @@ Un led es un diodo, por lo que solamente permite el paso de la corriente eléctr
 Funcionamiento del Diodo Emisor de Luz (LED)
 Cuando la electricidad pasa a través de un diodo, los átomos de uno de los materiales (contenido en un chip-reflector) son excitados a un mayor nivel. Los átomos en el primer material retienen mucha energía y requieren liberarla. Esta energía libera electrones al segundo material dentro del chip-reflector y, durante esta liberación, se produce la luz.
 
-En otras palabras, la electroluminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
+En otras palabras, la electro luminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
 
 Los led trabajan a tensiones más o menos de 2V (dos voltios). Si queremos conectarlos a otra tensión diferente deberemos conectar una resistencia en serie con él para que parte de la tensión se quede en la resistencia y al led solo le queden los 2V.
 
